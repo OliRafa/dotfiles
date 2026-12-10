@@ -32,6 +32,11 @@ Host marga
   port 56840
   user marga
 
+Host marga-windows
+  hostname 192.168.50.85
+  port 56840
+  user marga
+
 Host *
   IgnoreUnknown AddKeysToAgent,UseKeychain
   AddKeysToAgent yes
