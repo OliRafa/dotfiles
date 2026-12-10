@@ -5,3 +5,6 @@ customCommands:
     context: "global"
     loadingText: "Generating commit using Commitizen"
     output: terminal
+git:
+  diffRenderers:
+    - command: delta --{{colorScheme}} --paging=never
